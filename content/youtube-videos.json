@@ -1,6 +1,14 @@
 {
   "videos": [
     {
+      "id": "xXpCoBwtRjo",
+      "title": "Peace looks a lot like this 🏔️✨ #shorts #mountains #nature",
+      "publishedAt": "2026-11-28",
+      "url": "https://www.youtube.com/watch?v=xXpCoBwtRjo",
+      "thumbnail": "https://i.ytimg.com/vi/xXpCoBwtRjo/hqdefault.jpg",
+      "type": "short"
+    },
+    {
       "id": "U64UVaG6U9A",
       "title": "Proof that endings can be beautiful too 🌅✨ #shorts #vibes #sunset #makeitviral",
       "publishedAt": "2026-11-23",
@@ -55,15 +63,7 @@
       "url": "https://www.youtube.com/watch?v=ecxFs6CsNpY",
       "thumbnail": "https://i.ytimg.com/vi/ecxFs6CsNpY/hqdefault.jpg",
       "type": "video"
-    },
-    {
-      "id": "AOzNUHbD-Xc",
-      "title": "🏔️ Solan From Above ❤️🌿 | Pahadon Ka Sukoon ✨",
-      "publishedAt": "2026-10-24",
-      "url": "https://www.youtube.com/watch?v=AOzNUHbD-Xc",
-      "thumbnail": "https://i.ytimg.com/vi/AOzNUHbD-Xc/hqdefault.jpg",
-      "type": "video"
     }
   ],
-  "syncedAt": "2026-11-23T19:26:14.416Z"
+  "syncedAt": "2026-11-30T20:29:11.146Z"
 }
