@@ -1,6 +1,22 @@
 {
   "videos": [
     {
+      "id": "kQBA2aNMOnA",
+      "title": "POV: A perfect sunny day in Solan ☀️🏔️ #shorts #himachal #solan",
+      "publishedAt": "2026-12-01",
+      "url": "https://www.youtube.com/watch?v=kQBA2aNMOnA",
+      "thumbnail": "https://i.ytimg.com/vi/kQBA2aNMOnA/hqdefault.jpg",
+      "type": "short"
+    },
+    {
+      "id": "amgYalN4akk",
+      "title": "🏔️ Dagshai Views Hit Different ❤️🌿 | Himachal Diaries ✨",
+      "publishedAt": "2026-12-01",
+      "url": "https://www.youtube.com/watch?v=amgYalN4akk",
+      "thumbnail": "https://i.ytimg.com/vi/amgYalN4akk/hqdefault.jpg",
+      "type": "video"
+    },
+    {
       "id": "xXpCoBwtRjo",
       "title": "Peace looks a lot like this 🏔️✨ #shorts #mountains #nature",
       "publishedAt": "2026-11-28",
@@ -47,23 +63,7 @@
       "url": "https://www.youtube.com/watch?v=jULjmdFO_kw",
       "thumbnail": "https://i.ytimg.com/vi/jULjmdFO_kw/hqdefault.jpg",
       "type": "video"
-    },
-    {
-      "id": "uucXwt1kceQ",
-      "title": "Brijeshwar Mahadev, Deothal  and 170+ Years Old Hanging Bridge ✨",
-      "publishedAt": "2026-11-01",
-      "url": "https://www.youtube.com/watch?v=uucXwt1kceQ",
-      "thumbnail": "https://i.ytimg.com/vi/uucXwt1kceQ/hqdefault.jpg",
-      "type": "video"
-    },
-    {
-      "id": "ecxFs6CsNpY",
-      "title": "Lost in the beauty of Solan, Himachal Pradesh ❤️",
-      "publishedAt": "2026-10-31",
-      "url": "https://www.youtube.com/watch?v=ecxFs6CsNpY",
-      "thumbnail": "https://i.ytimg.com/vi/ecxFs6CsNpY/hqdefault.jpg",
-      "type": "video"
     }
   ],
-  "syncedAt": "2026-11-30T20:29:11.146Z"
+  "syncedAt": "2026-12-07T20:58:18.842Z"
 }
